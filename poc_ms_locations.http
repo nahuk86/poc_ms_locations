@@ -1,0 +1,6 @@
+@poc_ms_locations_HostAddress = http://localhost:5214
+
+GET {{poc_ms_locations_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
